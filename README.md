@@ -9,7 +9,7 @@
 
 ### 🚀 About Me
 
-- 🔭 Full-Stack Developer with **4+ years of experience** building end-to-end applications using **Java, Angular, Spring Boot** and modern web technologies
+- 🔭 Full-Stack Developer, building end-to-end applications using **Java, Angular, Spring Boot** and modern web technologies
 - 🌱 Hands-on expertise in **REST APIs**, scalable backend design, and responsive frontend interfaces
 - 👨‍🏫 Enjoy **mentoring junior developers** and driving clean, maintainable, high-quality code through regular code reviews
 - 🤝 Collaborate closely with Business Analysts, Designers, and QA teams within **Agile / Scrum** delivery
