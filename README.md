@@ -67,7 +67,7 @@
 | **ITO Quiz** | Online exam portal with exam-ID generation, assessment-taking, and admin question management |
 
 ---
-
+<!--
 ### 📊 GitHub Stats
 
 <p align="center">
@@ -82,7 +82,7 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=sathish-sn&theme=tokyonight&row=1&column=6" alt="Trophies"/>
 </p>
-
+-->
 ---
 
 ### 🤝 Connect with Me
